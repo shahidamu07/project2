@@ -10,3 +10,6 @@ Shahid.
 
 # Learning
 Git command.
+
+# Which Command
+Push Command
