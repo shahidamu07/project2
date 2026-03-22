@@ -2,5 +2,11 @@
 
 This project was created from local system.
 
-# creater
+# creator
 Created by Shahid.
+
+# Operated by 
+Shahid.
+
+# Learning
+Git command.
